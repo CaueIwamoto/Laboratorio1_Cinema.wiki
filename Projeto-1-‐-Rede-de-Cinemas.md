@@ -9,3 +9,7 @@
 **Imagem diagrama dos casos de uso:**
 
 <img width="797" height="1790" alt="diagrama_caso_de_uso drawio" src="https://github.com/user-attachments/assets/5aee970e-0b06-46f1-b5d7-c1f96110cd4f" />
+
+---
+
+# Diagrama de Classes
