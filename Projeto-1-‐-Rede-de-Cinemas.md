@@ -10,6 +10,112 @@
 
 <img width="797" height="1790" alt="diagrama_caso_de_uso drawio" src="https://github.com/user-attachments/assets/5aee970e-0b06-46f1-b5d7-c1f96110cd4f" />
 
+1. Caso de Uso: Gestão Operacional e Governamental
+Função
+
+Gerenciar o catálogo de filmes, sessões e o envio de relatórios obrigatórios para a ANCINE.
+
+Atores
+
+Programa Administrador IA (Ator Principal)
+
+ANCINE (Ator Secundário)
+
+Pré-condição
+
+O Administrador deve estar autenticado no sistema.
+
+A ANCINE deve ter enviado a "Lista oficial de filmes".
+
+Pós-condição
+
+Os filmes e sessões estarão atualizados no banco de dados.
+
+A ANCINE terá recebido o relatório por e-mail.
+
+Fluxo Principal
+
+O Programa Administrador IA recebe a lista oficial de filmes da ANCINE.
+
+O Sistema permite ao Administrador Cadastrar Filmes.
+
+O Administrador utiliza a função Gerenciar sessões.
+
+O Administrador seleciona a opção Gerar relatórios.
+
+O Sistema executa obrigatoriamente a função Enviar relatório por e-mail (Include).
+
+A ANCINE recebe o relatório em sua caixa de entrada.
+
+2. Caso de Uso: Benefícios do Cliente Fidelidade
+Função
+
+Validar o status de fidelidade e conceder benefícios como reserva de assentos e ingressos gratuitos.
+
+Atores
+
+Cliente Fidelidade
+
+Programa fidelidade API
+
+Pré-condição
+
+O Usuário deve possuir um cadastro de fidelidade ativo.
+
+A API de Fidelidade deve estar online para validação.
+
+Pós-condição
+
+O benefício (reserva ou ingresso grátis) é concedido e registrado.
+
+Fluxo Principal
+
+A Programa fidelidade API executa a função Validar fidelidade.
+
+O Sistema realiza a Validação da data de compra e Validação do mês de aniversário.
+
+O Cliente Fidelidade solicita Adquirir ingresso gratuito.
+
+O Sistema exige a inclusão do passo Validar mês de aniversário (Include).
+
+O Sistema libera o ingresso gratuito ao cliente.
+
+Fluxo Alternativo (Extensão)
+2a) O Cliente Fidelidade opta por Reservar assento.
+2b) O Sistema estende a funcionalidade de Validar data de compra para permitir a reserva (Extends).
+
+3. Caso de Uso: Fluxo do Cliente (Público Geral)
+Função
+
+Permitir o acesso, consulta e compra de ingressos para usuários comuns.
+
+Atores
+
+Cliente
+
+Pré-condição
+
+O Usuário deve ter acesso à internet e ao aplicativo/site.
+
+Pós-condição
+
+O Usuário terá seu ingresso comprado e/ou sua conta criada.
+
+Fluxo Principal
+
+O Cliente seleciona a opção Cadastrar.
+
+O Sistema realiza o registro e o usuário pode Logar.
+
+O Cliente acessa a opção Consultar catálogo de filmes.
+
+O Cliente seleciona a opção Comprar ingresso.
+
+O Sistema processa o pagamento e emite o bilhete.
+
+Fluxo Alternativo (Extensão)
+3a) Ao consultar o catálogo, o Cliente decide Reservar sessões.
+3b) O Sistema estende a consulta para o fluxo de reserva (Extends).
 ---
 
 # Diagrama de Classes
