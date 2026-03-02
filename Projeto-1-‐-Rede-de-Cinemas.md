@@ -29,17 +29,26 @@
 **Fluxo Principal:**
 
 1 - ANCINE acessa o sistema;
+
 2 - ANCINE envia lista oficial de filmes;
+
 3 - Sistema valida os dados recebidos;
+
 4 - Sistema armazena a lista;
+
 5 - Sistema confirma recebimento;
+
 
 **Fluxos Secundários:**
 
 2.1 - Lista inválida;
+
 3.1 - Sistema identifica inconsistência;
+
 2.2 - Sistema notifica ANCINE;
+
 5.1 - Processo é encerrado;
+
 
 ### 📌 UC_02 – Receber relatório por e-mail (ANCINE)
 
@@ -49,14 +58,20 @@
 **Fluxo Principal:**
 
 1 - Sistema gera relatório;
+
 2 - Sistema envia relatório por e-mail;
+
 3 - ANCINE recebe o e-mail;
+
 
 **Fluxos Secundários:**
 
 2.1 - Falha no envio;
+
 2.2 - Sistema registra erro;
+
 2.3 - Sistema tenta reenviar;
+
 
 ### 📌 UC_03 – Receber lista oficial de filmes (Administrador IA)
 
@@ -66,8 +81,11 @@
 **Fluxo Principal:**
 
 1 - Sistema recebe lista da ANCINE;
+
 2 - Sistema disponibiliza lista ao administrador;
+
 3 - Administrador visualiza lista;
+
 
 ### 📌 UC_04 – Gerar relatórios
 
@@ -77,15 +95,22 @@
 **Fluxo Principal:**
 
 1 - Administrador acessa funcionalidade;
+
 2 - Administrador seleciona filtros/período;
+
 3 - Sistema gera relatório;
+
 4 - Sistema executa <<include>> UC_05 – Enviar relatório por e-mail;
+
 
 **Fluxos Secundários:**
 
 1.1 - Não há dados;
+
 1.2 - Sistema informa ausência de dados;
+
 4.1 - Processo é encerrado;
+
 
 ### 📌 UC_05 – Enviar relatório por e-mail
 
@@ -95,17 +120,26 @@
 **Fluxo Principal:**
 
 1 - Sistema recebe relatório gerado;
+
 2 - Sistema identifica destinatário;
+
 3 - Sistema formata e-mail;
+
 4 - Sistema anexa relatório;
+
 5 - Sistema envia e-mail;
+
 6 - Sistema registra envio;
+
 
 **Fluxos Secundários:**
 
 1.1 - Servidor indisponível;
+
 1.2 - Sistema registra erro;
+
 1.3 - Sistema tenta reenviar;
+
 
 ### 📌 UC_06 – Cadastrar filmes
 
@@ -115,16 +149,24 @@
 **Fluxo Principal:**
 
 1 - Administrador acessa cadastro;
+
 2 - Administrador informa dados do filme;
+
 3 - Sistema valida dados;
+
 4 - Sistema salva filme;
+
 5 - Sistema confirma cadastro;
+
 
 **Fluxos Secundários:**
 
 1.1 - Dados inválidos;
+
 3.1 - Sistema informa erro;
+
 3.2 - Administrador corrige dados;
+
 
 ### 📌 UC_07 – Gerenciar sessões
 
@@ -134,15 +176,22 @@
 **Fluxo Principal:**
 
 1 - Administrador acessa sessões;
+
 2 - Administrador cria/edita/remove sessão;
+
 3 - Sistema valida disponibilidade;
+
 4 - Sistema salva alterações;
+
 
 **Fluxos Secundários:**
 
 2.1 - Conflito de horário;
+
 3.1 - Sistema informa conflito;
+
 3.2 - Operação é cancelada;
+
 
 ### 📌 UC_08 – Reservar assento
 
@@ -152,16 +201,24 @@
 **Fluxo Principal:**
 
 1 - Cliente seleciona sessão;
+
 2 - Cliente escolhe assento;
+
 3 - Sistema verifica disponibilidade;
+
 4 - Sistema reserva assento;
+
 5 - Sistema confirma reserva;
+
 
 **Fluxos Secundários:**
 
 3.1 - Assento indisponível;
+
 3.2 - Sistema informa indisponibilidade;
+
 2.1 - Cliente escolhe outro assento;
+
 
 ### 📌 UC_09 – Validar data de compra
 
@@ -171,14 +228,20 @@
 **Fluxo Principal:**
 
 1 - Sistema recebe data;
+
 2 - Sistema verifica regras de negócio;
+
 3 - Sistema confirma validade;
+
 
 **Fluxos Secundários:**
 
 3.1 - Data inválida;
+
 3.2 - Sistema bloqueia operação;
+
 3.3 - Sistema informa erro;
+
 
 ### 📌 UC_10 – Validar fidelidade
 
@@ -188,15 +251,22 @@
 **Fluxo Principal:**
 
 1 - Sistema envia dados à API Fidelidade;
+
 2 - API valida cliente;
+
 3 - API retorna status;
+
 4 - Sistema processa resposta;
+
 
 **Fluxos Secundários:**
 
 1.1 - API indisponível;
+
 1.2 - Sistema registra erro;
+
 1.3 - Sistema informa indisponibilidade;
+
 
 ### 📌 UC_11 – Validar mês de aniversário
 
@@ -206,13 +276,18 @@
 **Fluxo Principal:**
 
 1 - Sistema consulta data de nascimento;
+
 2 - Sistema compara com mês atual;
+
 3 - Sistema confirma elegibilidade;
+
 
 **Fluxos Secundários:**
 
 1.1 - Não é mês de aniversário;
+
 1.2 - Sistema nega benefício;
+
 
 ### 📌 UC_12 – Adquirir ingresso gratuito
 
@@ -222,14 +297,20 @@
 **Fluxo Principal:**
 
 1 - Cliente solicita ingresso gratuito;
+
 2 - Sistema executa <<include>> UC_11 – Validar mês de aniversário;
+
 3 - Sistema confirma elegibilidade;
+
 4 - Sistema emite ingresso;
+
 
 **Fluxos Secundários:**
 
 2.1 - Cliente não elegível;
+
 2.2 - Sistema informa impossibilidade;
+
 
 ### 📌 UC_13 – Logar
 
@@ -239,14 +320,20 @@
 **Fluxo Principal:**
 
 1 - Cliente informa login e senha;
+
 2 - Sistema valida credenciais;
+
 3 - Sistema concede acesso;
+
 
 **Fluxos Secundários:**
 
 1.1 - Credenciais inválidas;
+
 2.1 - Sistema informa erro;
+
 1.2 - Cliente tenta novamente;
+
 
 ### 📌 UC_14 – Consultar catálogo de filmes
 
@@ -256,8 +343,11 @@
 **Fluxo Principal:**
 
 1 - Cliente acessa catálogo;
+
 2 - Sistema exibe lista de filmes;
+
 3 - Cliente visualiza detalhes;
+
 
 ### 📌 UC_15 – Reservar sessões
 
@@ -267,9 +357,13 @@
 **Fluxo Principal:**
 
 1 - Cliente consulta catálogo;
+
 2 - Cliente seleciona sessão;
+
 3 - Sistema executa <<extend>> UC_08 – Reservar assento;
+
 4 - Sistema confirma reserva;
+
 
 ### 📌 UC_16 – Comprar ingresso
 
@@ -279,16 +373,24 @@
 **Fluxo Principal:**
 
 1 - Cliente seleciona sessão;
+
 2 - Cliente escolhe assento;
+
 3 - Cliente realiza pagamento;
+
 4 - Sistema confirma pagamento;
+
 5 - Sistema emite ingresso;
+
 
 **Fluxos Secundários:**
 
 3.1 - Pagamento recusado;
+
 4.1 - Sistema informa falha;
+
 3.2 - Cliente tenta outro meio;
+
 
 ### 📌 UC_17 – Cadastrar (Cliente)
 
@@ -298,16 +400,24 @@
 **Fluxo Principal:**
 
 1 - Cliente acessa cadastro;
+
 2 - Cliente informa dados;
+
 3 - Sistema valida informações;
+
 4 - Sistema cria conta;
+
 5 - Sistema confirma cadastro;
+
 
 **Fluxos Secundários:**
 
 3.1 - Sistema informa que e-mail já está cadastrado;
+
 3.2 - Sistema informa erro;
+
 2.1 - Cliente corrige dados;
+
 
 ---
 
