@@ -14,11 +14,11 @@
 ## Descrição dos Casos de Uso
 
 **👥 Atores**
-- ANCINE
-- Administrador IA
-- Cliente
-- Cliente Fidelidade
-- API Programa Fidelidade
+- ANCINE;
+- Administrador IA;
+- Cliente;
+- Cliente Fidelidade;
+- API Programa Fidelidade;
 
 
 ### 📌 UC_01 – Enviar lista oficial de filmes
