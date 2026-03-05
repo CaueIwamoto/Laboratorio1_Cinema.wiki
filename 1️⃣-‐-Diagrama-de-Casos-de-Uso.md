@@ -417,6 +417,3 @@
 3.2 - Sistema informa erro;
 
 2.1 - Cliente corrige dados;
-
-
----
