@@ -12,11 +12,9 @@
 ## Descrição dos Casos de Uso
 
 **👥 Atores**
-- ANCINE;
-- Administrador IA;
 - Cliente;
-- Cliente Fidelidade;
-- API Programa Fidelidade;
+- Programa Administrador IA;
+- ANCINE.
 
 
 ### UC_01 – Criar Conta
