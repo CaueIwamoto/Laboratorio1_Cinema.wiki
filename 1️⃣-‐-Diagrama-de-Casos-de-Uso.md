@@ -19,399 +19,360 @@
 - API Programa Fidelidade;
 
 
-### 📌 UC_01 – Enviar lista oficial de filmes
+### UC_01 – Criar Conta
 
-- Identificação: UC_01
-- Descrição breve: Permitir que a ANCINE envie a lista oficial de filmes ao sistema.
+Identificação: UC_01
+Descrição breve: Permitir que um cliente crie uma conta no sistema.
 
-**Fluxo Principal:**
+Fluxo Principal
 
-1 - ANCINE acessa o sistema;
+Cliente acessa a opção Criar Conta
 
-2 - ANCINE envia lista oficial de filmes;
+Cliente informa seus dados pessoais
 
-3 - Sistema valida os dados recebidos;
+Sistema valida os dados informados
 
-4 - Sistema armazena a lista;
+Sistema registra a conta do cliente
 
-5 - Sistema confirma recebimento;
+Sistema confirma criação da conta
 
+Fluxo Secundário
 
-**Fluxos Secundários:**
+FS001 – Criar Conta Fidelidade
 
-2.1 - Lista inválida;
+Cliente solicita criação de conta fidelidade
 
-3.1 - Sistema identifica inconsistência;
+Sistema redireciona para o caso de uso Criar Conta Fidelidade
 
-2.2 - Sistema notifica ANCINE;
+UC_02 – Criar Conta Fidelidade
 
-5.1 - Processo é encerrado;
+Identificação: UC_02
+Descrição breve: Permitir que um cliente crie uma conta no programa de fidelidade.
 
+Fluxo Principal
 
-### 📌 UC_02 – Receber relatório por e-mail (ANCINE)
+Cliente seleciona criar conta fidelidade
 
-- Identificação: UC_02
-- Descrição breve: Permitir que a ANCINE receba relatórios enviados pelo sistema.
+Sistema verifica se o cliente possui conta
 
-**Fluxo Principal:**
+Sistema registra conta fidelidade
 
-1 - Sistema gera relatório;
+Sistema habilita benefícios do programa fidelidade
 
-2 - Sistema envia relatório por e-mail;
+Fluxo Secundário
 
-3 - ANCINE recebe o e-mail;
+FS001 – Reservar Assento Especial
 
+Cliente solicita reserva de assento especial
 
-**Fluxos Secundários:**
+Sistema registra preferência de assento especial
 
-2.1 - Falha no envio;
+FS002 – Obter Ingresso Gratuito
 
-2.2 - Sistema registra erro;
+Sistema verifica pontos acumulados
 
-2.3 - Sistema tenta reenviar;
+Sistema concede ingresso gratuito ao cliente
 
+UC_03 – Entrar na Conta
 
-### 📌 UC_03 – Receber lista oficial de filmes (Administrador IA)
+Identificação: UC_03
+Descrição breve: Permitir que o cliente acesse sua conta no sistema.
 
-- Identificação: UC_03
-- Descrição breve: Permitir que o administrador visualize a lista oficial enviada pela ANCINE.
+Fluxo Principal
 
-**Fluxo Principal:**
+Cliente seleciona entrar na conta
 
-1 - Sistema recebe lista da ANCINE;
+Cliente informa login e senha
 
-2 - Sistema disponibiliza lista ao administrador;
+Sistema valida as credenciais
 
-3 - Administrador visualiza lista;
+Sistema concede acesso ao sistema
 
+Sistema executa Analisar Benefício de Meia-Entrada [FS001]
 
-### 📌 UC_04 – Gerar relatórios
+Fluxo Secundário
 
-- Identificação: UC_04
-- Descrição breve: Permitir que o administrador gere relatórios do sistema.
+FS001 – Analisar Benefício de Meia-Entrada
 
-**Fluxo Principal:**
+Sistema verifica se o cliente possui direito à meia-entrada
 
-1 - Administrador acessa funcionalidade;
+Sistema registra benefício na conta
 
-2 - Administrador seleciona filtros/período;
+UC_04 – Analisar Benefício de Meia-Entrada
 
-3 - Sistema gera relatório;
+Identificação: UC_04
+Descrição breve: Verificar se o cliente possui direito ao benefício de meia-entrada.
 
-4 - Sistema executa <<include>> UC_05 – Enviar relatório por e-mail;
+Fluxo Principal
 
+Sistema verifica dados do cliente
 
-**Fluxos Secundários:**
+Sistema valida documentação ou condição
 
-1.1 - Não há dados;
+Sistema registra benefício de meia-entrada
 
-1.2 - Sistema informa ausência de dados;
+UC_05 – Consultar Catálogo de Filmes
 
-4.1 - Processo é encerrado;
+Identificação: UC_05
+Descrição breve: Permitir que o cliente visualize os filmes disponíveis.
 
+Fluxo Principal
 
-### 📌 UC_05 – Enviar relatório por e-mail
+Cliente acessa catálogo de filmes
 
-- Identificação: UC_05
-- Descrição breve: Enviar relatório gerado para a ANCINE via e-mail.
+Sistema apresenta lista de filmes disponíveis
 
-**Fluxo Principal:**
+Cliente seleciona filme para visualizar detalhes
 
-1 - Sistema recebe relatório gerado;
+UC_06 – Comprar Ingresso
 
-2 - Sistema identifica destinatário;
+Identificação: UC_06
+Descrição breve: Permitir que o cliente compre um ingresso para uma sessão.
 
-3 - Sistema formata e-mail;
+Fluxo Principal
 
-4 - Sistema anexa relatório;
+Cliente seleciona filme desejado
 
-5 - Sistema envia e-mail;
+Sistema executa Reservar Sessão [FS001]
 
-6 - Sistema registra envio;
+Cliente seleciona assento
 
+Sistema executa Reservar Assento [FS002]
 
-**Fluxos Secundários:**
+Sistema executa Conceder Meia-Entrada [FS003]
 
-1.1 - Servidor indisponível;
+Sistema confirma compra do ingresso
 
-1.2 - Sistema registra erro;
+Sistema gera ingresso
 
-1.3 - Sistema tenta reenviar;
+Fluxos Secundários
 
+FS001 – Reservar Sessão
 
-### 📌 UC_06 – Cadastrar filmes
+Sistema registra sessão escolhida
 
-- Identificação: UC_06
-- Descrição breve: Permitir que o administrador cadastre filmes no sistema.
+FS002 – Reservar Assento
 
-**Fluxo Principal:**
+Sistema verifica disponibilidade do assento
 
-1 - Administrador acessa cadastro;
+Sistema reserva assento escolhido
 
-2 - Administrador informa dados do filme;
+FS003 – Conceder Meia-Entrada
 
-3 - Sistema valida dados;
+Sistema verifica se cliente possui benefício
 
-4 - Sistema salva filme;
+Sistema aplica desconto no ingresso
 
-5 - Sistema confirma cadastro;
+UC_07 – Comprar Ingresso Digital
 
+Identificação: UC_07
+Descrição breve: Permitir que o cliente receba o ingresso em formato digital.
 
-**Fluxos Secundários:**
+Fluxo Principal
 
-1.1 - Dados inválidos;
+Cliente seleciona opção de ingresso digital
 
-3.1 - Sistema informa erro;
+Sistema gera ingresso eletrônico
 
-3.2 - Administrador corrige dados;
+Sistema disponibiliza ingresso no aplicativo ou e-mail
 
+UC_08 – Comprar Ingresso Impresso
 
-### 📌 UC_07 – Gerenciar sessões
+Identificação: UC_08
+Descrição breve: Permitir que o cliente obtenha o ingresso impresso.
 
-- Identificação: UC_07
-- Descrição breve: Permitir que o administrador crie, altere ou exclua sessões.
+Fluxo Principal
 
-**Fluxo Principal:**
+Cliente seleciona ingresso impresso
 
-1 - Administrador acessa sessões;
+Sistema envia pedido de impressão
 
-2 - Administrador cria/edita/remove sessão;
+Sistema entrega ingresso físico ao cliente
 
-3 - Sistema valida disponibilidade;
+UC_09 – Reservar Assento
 
-4 - Sistema salva alterações;
+Identificação: UC_09
+Descrição breve: Permitir que o cliente escolha um assento para a sessão.
 
+Fluxo Principal
 
-**Fluxos Secundários:**
+Sistema apresenta mapa de assentos
 
-2.1 - Conflito de horário;
+Cliente seleciona assento
 
-3.1 - Sistema informa conflito;
+Sistema registra reserva do assento
 
-3.2 - Operação é cancelada;
+Fluxo Secundário
 
+FS001 – Rejeitar Reserva Duplicada
 
-### 📌 UC_08 – Reservar assento
+Sistema detecta assento já reservado
 
-- Identificação: UC_08
-- Descrição breve: Permitir que cliente reserve um assento em uma sessão.
+Sistema rejeita reserva
 
-**Fluxo Principal:**
+Cliente seleciona outro assento
 
-1 - Cliente seleciona sessão;
+UC_10 – Reservar Sessão
 
-2 - Cliente escolhe assento;
+Identificação: UC_10
+Descrição breve: Permitir que o cliente selecione uma sessão para o filme.
 
-3 - Sistema verifica disponibilidade;
+Fluxo Principal
 
-4 - Sistema reserva assento;
+Sistema apresenta sessões disponíveis
 
-5 - Sistema confirma reserva;
+Cliente seleciona sessão
 
+Sistema registra reserva da sessão
 
-**Fluxos Secundários:**
+UC_11 – Conceder Meia-Entrada
 
-3.1 - Assento indisponível;
+Identificação: UC_11
+Descrição breve: Aplicar desconto de meia-entrada para clientes elegíveis.
 
-3.2 - Sistema informa indisponibilidade;
+Fluxo Principal
 
-2.1 - Cliente escolhe outro assento;
+Sistema verifica benefício do cliente
 
+Sistema calcula valor com desconto
 
-### 📌 UC_09 – Validar data de compra
+Sistema atualiza valor final do ingresso
 
-- Identificação: UC_09
-- Descrição breve: Validar se a data permite realizar reserva.
+UC_12 – Rejeitar Reserva Duplicada
 
-**Fluxo Principal:**
+Identificação: UC_12
+Descrição breve: Impedir que um mesmo assento seja reservado mais de uma vez.
 
-1 - Sistema recebe data;
+Fluxo Principal
 
-2 - Sistema verifica regras de negócio;
+Sistema verifica reservas existentes
 
-3 - Sistema confirma validade;
+Sistema identifica duplicidade
 
+Sistema bloqueia nova reserva
 
-**Fluxos Secundários:**
+UC_13 – Gerenciar Sessões
 
-3.1 - Data inválida;
+Identificação: UC_13
+Descrição breve: Permitir que o administrador gerencie sessões de filmes.
 
-3.2 - Sistema bloqueia operação;
+Fluxo Principal
 
-3.3 - Sistema informa erro;
+Administrador acessa gerenciamento de sessões
 
+Administrador visualiza sessões existentes
 
-### 📌 UC_10 – Validar fidelidade
+Administrador altera ou remove sessões
 
-- Identificação: UC_10
-- Descrição breve: Validar situação do cliente no programa de fidelidade via API.
+Sistema salva alterações
 
-**Fluxo Principal:**
+UC_14 – Cadastrar Sessões
 
-1 - Sistema envia dados à API Fidelidade;
+Identificação: UC_14
+Descrição breve: Permitir que o administrador cadastre novas sessões.
 
-2 - API valida cliente;
+Fluxo Principal
 
-3 - API retorna status;
+Administrador acessa cadastro de sessões
 
-4 - Sistema processa resposta;
+Administrador informa dados da sessão
 
+Sistema registra sessão
 
-**Fluxos Secundários:**
+Sistema confirma cadastro
 
-1.1 - API indisponível;
+UC_15 – Gerar Relatórios
 
-1.2 - Sistema registra erro;
+Identificação: UC_15
+Descrição breve: Permitir que o administrador gere relatórios operacionais.
 
-1.3 - Sistema informa indisponibilidade;
+Fluxo Principal
 
+Administrador solicita relatório
 
-### 📌 UC_11 – Validar mês de aniversário
+Sistema coleta dados
 
-- Identificação: UC_11
-- Descrição breve: Verificar se cliente está no mês de aniversário.
+Sistema gera relatório
 
-**Fluxo Principal:**
+Sistema apresenta relatório
 
-1 - Sistema consulta data de nascimento;
+UC_16 – Selecionar Lista de Filmes
 
-2 - Sistema compara com mês atual;
+Identificação: UC_16
+Descrição breve: Permitir que o administrador selecione os filmes disponíveis.
 
-3 - Sistema confirma elegibilidade;
+Fluxo Principal
 
+Sistema recebe lista oficial da ANCINE
 
-**Fluxos Secundários:**
+Sistema executa Gerar Lista Oficial de Filmes [FS001]
 
-1.1 - Não é mês de aniversário;
+Administrador seleciona filmes desejados
 
-1.2 - Sistema nega benefício;
+Sistema executa Disponibilizar Lista de Filmes Selecionados [FS002]
 
+Fluxos Secundários
 
-### 📌 UC_12 – Adquirir ingresso gratuito
+FS001 – Gerar Lista Oficial de Filmes
 
-- Identificação: UC_12
-- Descrição breve: Permitir que cliente fidelidade adquira ingresso gratuito.
+ANCINE envia lista oficial
 
-**Fluxo Principal:**
+Sistema registra lista no sistema
 
-1 - Cliente solicita ingresso gratuito;
+FS002 – Disponibilizar Lista de Filmes Selecionados
 
-2 - Sistema executa <<include>> UC_11 – Validar mês de aniversário;
+Sistema publica filmes selecionados para os clientes
 
-3 - Sistema confirma elegibilidade;
+UC_17 – Gerar Lista Oficial de Filmes
 
-4 - Sistema emite ingresso;
+Identificação: UC_17
+Descrição breve: Permitir que a ANCINE forneça a lista oficial de filmes.
 
+Fluxo Principal
 
-**Fluxos Secundários:**
+ANCINE envia lista de filmes
 
-2.1 - Cliente não elegível;
+Sistema recebe dados
 
-2.2 - Sistema informa impossibilidade;
+Sistema registra lista oficial
 
+UC_18 – Disponibilizar Lista de Filmes Selecionados
 
-### 📌 UC_13 – Logar
+Identificação: UC_18
+Descrição breve: Disponibilizar aos clientes os filmes selecionados.
 
-- Identificação: UC_13
-- Descrição breve: Permitir autenticação do cliente.
+Fluxo Principal
 
-**Fluxo Principal:**
+Sistema recebe lista selecionada
 
-1 - Cliente informa login e senha;
+Sistema publica lista no catálogo
 
-2 - Sistema valida credenciais;
+Clientes passam a visualizar filmes disponíveis
 
-3 - Sistema concede acesso;
+UC_19 – Reservar Assento Especial
 
+Identificação: UC_19
+Descrição breve: Permitir que clientes fidelidade reservem assentos especiais.
 
-**Fluxos Secundários:**
+Fluxo Principal
 
-1.1 - Credenciais inválidas;
+Cliente fidelidade seleciona assento especial
 
-2.1 - Sistema informa erro;
+Sistema verifica disponibilidade
 
-1.2 - Cliente tenta novamente;
+Sistema confirma reserva
 
+UC_20 – Obter Ingresso Gratuito
 
-### 📌 UC_14 – Consultar catálogo de filmes
+Identificação: UC_20
+Descrição breve: Permitir que clientes fidelidade obtenham ingressos gratuitos.
 
-- Identificação: UC_14
-- Descrição breve: Permitir que cliente visualize o catálogo disponível.
+Fluxo Principal
 
-**Fluxo Principal:**
+Sistema verifica pontos acumulados
 
-1 - Cliente acessa catálogo;
+Sistema valida elegibilidade
 
-2 - Sistema exibe lista de filmes;
+Sistema gera ingresso gratuito
 
-3 - Cliente visualiza detalhes;
-
-
-### 📌 UC_15 – Reservar sessões
-
-- Identificação: UC_15
-- Descrição breve: Permitir que cliente reserve sessão após consulta.
-
-**Fluxo Principal:**
-
-1 - Cliente consulta catálogo;
-
-2 - Cliente seleciona sessão;
-
-3 - Sistema executa <<extend>> UC_08 – Reservar assento;
-
-4 - Sistema confirma reserva;
-
-
-### 📌 UC_16 – Comprar ingresso
-
-- Identificação: UC_16
-- Descrição breve: Permitir que cliente compre ingresso.
-
-**Fluxo Principal:**
-
-1 - Cliente seleciona sessão;
-
-2 - Cliente escolhe assento;
-
-3 - Cliente realiza pagamento;
-
-4 - Sistema confirma pagamento;
-
-5 - Sistema emite ingresso;
-
-
-**Fluxos Secundários:**
-
-3.1 - Pagamento recusado;
-
-4.1 - Sistema informa falha;
-
-3.2 - Cliente tenta outro meio;
-
-
-### 📌 UC_17 – Cadastrar (Cliente)
-
-- Identificação: UC_17
-- Descrição breve: Permitir cadastro de novo cliente.
-
-**Fluxo Principal:**
-
-1 - Cliente acessa cadastro;
-
-2 - Cliente informa dados;
-
-3 - Sistema valida informações;
-
-4 - Sistema cria conta;
-
-5 - Sistema confirma cadastro;
-
-
-**Fluxos Secundários:**
-
-3.1 - Sistema informa que e-mail já está cadastrado;
-
-3.2 - Sistema informa erro;
-
-2.1 - Cliente corrige dados;
+Cliente recebe ingresso
