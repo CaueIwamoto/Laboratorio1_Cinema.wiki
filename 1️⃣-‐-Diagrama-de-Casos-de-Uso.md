@@ -1,13 +1,12 @@
 # Diagrama de Casos de Uso
 
 
-[Link para acessar diagrama de casos de uso pelo draw.io](https://drive.google.com/file/d/1yvHn1hWWloiNmeNMKU6v1ZEWLzeKkPtk/view?usp=sharing)
+[Link para acessar diagrama de casos de uso pelo draw.io](https://drive.google.com/file/d/15mNJXEn8XbbqlVIbf74l2bSVK1eZjo2C/view?usp=drive_link)
 
 
 **Imagem diagrama dos casos de uso:**
 
-<img width="1425" height="996" alt="Caso_de_uso_2 drawio (1)" src="https://github.com/user-attachments/assets/d69b58f6-c91d-422c-8ddc-79219e22bf64" />
-
+<img width="948" height="441" alt="Diagrama_Casos_De_Uso_ATT drawio(1)" src="https://github.com/user-attachments/assets/07e8b39c-cba0-4f1a-899f-b2d2a9a09a7d" />
 
 ## Descrição dos Casos de Uso
 
@@ -164,3 +163,120 @@
 5 - Sistema aplica o desconto no valor do ingresso;
 
 6 - Sistema continua o processo de compra.
+
+**Fluxos Secundários**
+
+**FS1 - Cliente não possui direito**
+
+      2.1 - Sistema verifica que o cliente não possui direito à meia-entrada;
+      3.1 - Sistema mantém o valor integral do ingresso;
+      4.1 - Fluxo retorna para o processo normal de compra.
+
+**FS2 - Comprovação inválida**
+
+      4.2 - Sistema identifica comprovação inválida;
+      5.2 - Sistema informa erro e solicita uma nova comprovação.
+
+### 📌 UC_06 – Consultar filmes em cartaz
+
+**Atores:** Cliente
+
+**Descrição:** Permitir que o cliente visualize os filmes disponíveis.
+
+**Fluxo Principal**
+
+1 - Cliente acessa a opção de consulta de filmes;
+
+2 - Sistema consulta os filmes disponíveis;
+
+3 - Sistema exibe lista de filmes em cartaz;
+
+4 - Cliente visualiza informações dos filmes e sessões.
+
+**Fluxo Secundário**
+
+**FS1 - Nenhum filme disponível**
+
+      2.1 - Sistema não encontra filmes cadastrados;
+
+      3.1 - Sistema informa que não há filmes em cartaz no momento.
+
+### 📌 UC_07 – Gerenciar sessões
+
+**Atores:** Programa Administrador IA
+
+**Descrição:** Permitir ao administrador gerenciar as sessões de filmes das salas de cinema.
+
+**Fluxo Principal**
+
+1 - Administrador acessa o módulo de gerenciamento das sessões;
+
+2 - Sistema exibe sessões existentes;
+
+3 - Administrador cria, altera ou remove sessões;
+
+4 - Sistema valida as alterações;
+
+5 - Sistema registra as informações atualizadas.
+
+**Fluxo Secundário**
+
+**FS1 - Conflito de horário**
+
+      4.1 - Sistema identifica conflito entre sessões;
+ 
+      5.1 - Sistema informa erro ao administrador;
+
+      6.1 - Administrador ajusta o horário.
+
+### 📌 UC_08 – Enviar relatório por e-mail
+
+**Atores:** Programa Administrador IA, ANCINE
+
+**Descrição:** Permitir o envio dos relatórios, que são feitos pelo administrador, para a ANCINE.
+
+**Fluxo Principal**
+
+1 - Administrador gera relatório sobre vendas, renda obtida, términos das sessões, reservas/vendas para auditoria e quantidade de vendas de ingressos de meia-entrada;
+
+2 - Administrador prepara o envio por e-mail;
+
+3 - Administrador envia o relatório para a ANCINE;
+
+4 - ANCINE recebe o relatório.
+
+**Fluxo Secundário**
+
+**FS1 - Falha no envio**
+
+      3.1 - Ocorre erro no envio do e-mail;
+
+      3.2 - Sistema registra a falha;
+
+      3.3 - Administrador tenta reenviar o relatório.
+
+### 📌 UC_09 – Gerar lista de filmes disponíveis
+
+**Atores:** ANCINE, Programa Administrador IA
+
+**Descrição:** Permitir que a ANCINE disponibilize a lista oficial de filmes que podem ser exibidos nos cinemas. Tudo isto enviado para o Administrador.
+
+**Fluxo Principal**
+
+1 - ANCINE gera a lista oficial de filmes;
+
+2 - Administrador recebe a lista de filmes;
+
+3 - Administrador armazena as informações;
+
+4 - Administrador disponibiliza os filmes aos cinemas.
+
+**Fluxo Secundário**
+
+**FS1 - Falha na atualização de lista**
+
+      2.1 - Administrador não consegue atualizar a lista;
+
+      3.1 - Administrador registra o erro;
+
+      2.2 - Administrador tenta novamente atualizar a lista
