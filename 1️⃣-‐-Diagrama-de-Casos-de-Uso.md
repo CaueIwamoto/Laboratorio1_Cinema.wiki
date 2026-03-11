@@ -101,7 +101,7 @@
 
      3.4 - Sistema permite a redefinição de senha.
 
-📌 UC_03 – Comprar ingresso
+**📌 UC_03 – Comprar ingresso**
 
 - **Atores:** Cliente
 
