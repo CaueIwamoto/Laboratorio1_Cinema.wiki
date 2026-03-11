@@ -11,161 +11,162 @@
 
 ## Descrição dos Casos de Uso
 
-Descrição dos Casos de Uso
 👥 Atores
+
 •	Cliente;
+
 •	Administrador;
+
 •	ANCINE.
-📌 UC_01 – Cadastrar cliente
-Atores: Cliente
-Descrição: Permitir que um novo cliente se cadastre no sistema.
-Fluxo Principal
+
+**📌 UC_01 – Cadastrar cliente**
+
+- **Atores:** Cliente
+
+- **Descrição:** Permitir que um novo cliente se cadastre no sistema.
+
+**Fluxo Principal**
+
 1 - Cliente acessa a opção de cadastro;
+
 2 - Sistema solicita os dados do cliente;
+
 3 - Cliente informa os dados solicitados;
+
 4 - Cliente confirma as informações;
+
 5 - Sistema registra o cliente no banco de dados;
+
 6 - Sistema confirma o cadastro.
-Fluxo Secundário
-FS1 - Dados inválidos
-  2.1 - Sistema informa dados incompletos ou inválidos;
-  2.2 - Cliente corrige os dados.
-FS2 - Cadastro repetido 
-  5.1 - Sistema informa que já há um cadastro com os dados do cliente;
-  5.2 - Cliente seleciona a opção de login.
-FS3 - Criar conta fidelidade 
-  1.1 - Cliente acessa a opção de criar conta fidelidade;
-  PARAMOS AQUI!!!!!!
-📌 UC_02 – Criar conta fidelidade
-Atores: Cliente
-Descrição: Permitir que um cliente realize o cadastro de uma conta no Programa de Fidelidade.
-Fluxo Principal
-1 - Cliente realiza cadastro no sistema;
-2 - Cliente escolhe participar do Programa de Fidelidade;
-3 - Sistema registra o cliente no Programa de Fidelidade;
-4 - Sistema confirma a criação da conta fidelidade.
-Fluxo Secundário
-FS1 - Cliente não deseja participar do Programa de Fidelidade
- 2.1 - Cliente opta por não participar do programa;
 
- 3.1 - Sistema finaliza o cadastro normalmente sem criar a conta fidelidade.
-📌 UC_03 – Realizar login
-Atores: Cliente
-Descrição: Permitir que o cliente acesse a sua conta no sistema para utilizar os serviços disponíveis, como: consultar filmes disponíveis em cartaz, compra de ingresso, reserva de assentos, etc.
-Fluxo Principal
+**Fluxo Secundário**
+
+<ins>FS1 - Dados inválidos</ins>
+
+      2.1 - Sistema informa dados incompletos ou inválidos;
+
+      2.2 - Cliente corrige os dados.
+
+<ins>FS2 - Cadastro repetido</ins> 
+
+      4.1 - Sistema informa que já há um cadastro com os dados do cliente;
+
+      4.2 - Cliente seleciona a opção de login.
+
+<ins>FS3 - Criar conta fidelidade</ins>
+
+      1.1 - Cliente acessa a opção de criar conta fidelidade;
+
+      1.2 - Sistema cadastra cliente como fiel;
+
+      1.3 - Sistema informa os benefícios que um fiel pode ter;
+
+      1.4 - Cliente confirma o cadastro;
+
+**📌 UC_02 – Realizar login**
+
+- **Atores:** Cliente
+
+- **Descrição:** Permitir que o cliente acesse a sua conta no sistema para utilizar os serviços disponíveis, como: consultar filmes disponíveis em cartaz, compra de ingresso, reserva de assentos, etc.
+
+**Fluxo Principal**
+
 1 - Cliente acessa a opção de login;
+
 2 - Sistema solicita credenciais;
+
 3 - Cliente informa e-mail e senha;
+
 4 - Sistema valida as credenciais;
+
 5 - Sistema autentica o cliente e libera acesso.
-Fluxo Secundário
-FS1 - Credenciais inválidas
-  4.1 - Sistema identifica credenciais incorretas;
 
-  5.1 - Sistema informa o erro de autenticação;
+**Fluxo Secundário**
 
-  6.1 - Cliente pode tentar novamente.
-📌 UC_04 – Comprar ingresso
-Atores: Cliente
-Descrição: Permitir que o cliente realize a compra de um ingresso para uma sessão de cinema. Fazendo sua reserva de assento, podendo utilizar os benefícios de fidelidade, ingresso de valor de meia-entrada, etc.
-Fluxo Principal
-1 - Cliente seleciona o filme;
-2 - Sistema apresenta sessões disponíveis;
-3 - Cliente escolhe a sessão desejada;
-4 - Cliente seleciona o assento;
-5 - Sistema verifica a disponibilidade de assento;
-6 - Cliente confirma compra;
-7 - Sistema processa a compra;
-8 - Sistema registra a venda do ingresso;
-9 - Sistema confirma a compra ao cliente.
-Fluxos Secundários
-FS1 - Assento indisponível
-  5.1 - Sistema detecta que o assento escolhido pelo cliente já foi reservado;
+<ins>FS1 - Credenciais inválidas</ins>
 
-  6.1 - Sistema informa indisponibilidade;
+      3.1 - Sistema identifica credenciais incorretas;
 
-  7.1 - Cliente escolhe outro assento.
-FS2 - Falha na confirmação da compra
-  7.2 - Ocorre falha na confirmação de compra;
+      3.2 - Sistema informa o erro de autenticação;
 
-  8.1 - Sistema cancela a operação;
+      3.3 - Cliente pode tentar novamente.
 
-  9.1 - Sistema informa o erro ao cliente.
-📌 UC_05 – Conceder meia-entrada
-Atores: Cliente
-Descrição: Aplicar desconto de ingresso meia-entrada quando o cliente possuir o direito ao benefício.
-Fluxo Principal
-1 - Cliente inicia a compra do ingresso;
-2 - Sistema verifica se o cliente possui direito à meia-entrada;
-3 - Cliente informa categoria de benefício (estudante, idoso ou professor);
-4 - Sistema valida a elegibilidade;
-5 - Sistema aplica o desconto no valor do ingresso;
-6 - Sistema continua o processo de compra.
-Fluxos Secundários
-FS1 - Cliente não possui direito
-  2.1 - Sistema verifica que o cliente não possui direito à meia-entrada;
-  3.1 - Sistema mantém o valor integral do ingresso;
-  4.1 - Fluxo retorna para o processo normal de compra.
-FS2 - Comprovação inválida
-  4.2 - Sistema identifica comprovação inválida;
-  5.2 - Sistema informa erro e solicita uma nova comprovação.
-📌 UC_06 – Consultar filmes em cartaz
-Atores: Cliente
-Descrição: Permitir que o cliente visualize os filmes disponíveis.
-Fluxo Principal
-1 - Cliente acessa a opção de consulta de filmes;
-2 - Sistema consulta os filmes disponíveis;
-3 - Sistema exibe lista de filmes em cartaz;
-4 - Cliente visualiza informações dos filmes e sessões.
-Fluxo Secundário
-FS1 - Nenhum filme disponível
-  2.1 - Sistema não encontra filmes cadastrados;
+<ins>FS2 - Redefinir Senha</ins>
 
-  3.1 - Sistema informa que não há filmes em cartaz no momento.
-📌 UC_07 – Gerenciar sessões
-Atores: Programa Administrador IA
-Descrição: Permitir ao administrador gerenciar as sessões de filmes das salas de cinema.
-Fluxo Principal
-1 - Administrador acessa o módulo de gerenciamento das sessões;
-2 - Sistema exibe sessões existentes;
-3 - Administrador cria, altera ou remove sessões;
-4 - Sistema valida as alterações;
-5 - Sistema registra as informações atualizadas.
-Fluxo Secundário
-FS1 - Conflito de horário
-  4.1 - Sistema identifica conflito entre sessões;
+     3.1 - Cliente seleciona a opção “Esqueci minha senha”;
 
-  5.1 - Sistema informa erro ao administrador;
+     3.2 - Sistema faz envia um código para o e-mail cadastrado;
+  
+     3.3 - Cliente informa o código;
 
-  6.1 - Administrador ajusta o horário.
-📌 UC_08 – Enviar relatório por e-mail
-Atores: Programa Administrador IA, ANCINE
-Descrição: Permitir o envio dos relatórios, que são feitos pelo administrador, para a ANCINE.
-Fluxo Principal
-1 - Administrador gera relatório sobre vendas, renda obtida, términos das sessões, reservas/vendas para auditoria e quantidade de vendas de ingressos de meia-entrada;
-2 - Administrador prepara o envio por e-mail;
-3 - Administrador envia o relatório para a ANCINE;
-4 - ANCINE recebe o relatório.
-Fluxo Secundário
-FS1 - Falha no envio
-  3.1 - Ocorre erro no envio do e-mail;
+     3.4 - Sistema permite a redefinição de senha.
 
-  3.2 - Sistema registra a falha;
+📌 UC_03 – Comprar ingresso
 
-  3.3 - Administrador tenta reenviar o relatório.
-📌 UC_09 – Gerar lista de filmes disponíveis
-Atores: ANCINE, Programa Administrador IA
-Descrição: Permitir que a ANCINE disponibilize a lista oficial de filmes que podem ser exibidos nos cinemas. Tudo isto enviado para o Administrador.
-Fluxo Principal
-1 - ANCINE gera a lista oficial de filmes;
-2 - Administrador recebe a lista de filmes;
-3 - Administrador armazena as informações;
-4 - Administrador disponibiliza os filmes aos cinemas.
-Fluxo Secundário
-FS1 - Falha na atualização de lista
-  2.1 - Administrador não consegue atualizar a lista;
+- **Atores:** Cliente
 
-  3.1 - Administrador registra o erro;
+- **Descrição:** Permitir que o cliente realize a compra de um ingresso para uma sessão de cinema. Fazendo sua reserva de assento, podendo utilizar os benefícios de fidelidade, ingresso de valor de meia-entrada, etc.
 
-  2.2 - Administrador tenta novamente atualizar a lista
+**Fluxo Principal**
 
+1 - Cliente consulta catalogo de filmes;
+
+2 - Cliente consulta catalogo de filmes;
+
+3 - Sistema informa lista de filmes em cartaz;
+
+4 - Cliente escolhe filme;
+
+5 - Cliente escolhe o dia e horário da sessão;
+
+6 - Cliente escolhe o assento disponível;
+
+7 - Cliente confirma as informações;
+
+8 - Sistema informa o valor da compra;
+
+9 - Cliente realiza a compra;
+
+10 - Cliente seleciona opção de “Obter ingresso virtual”;
+
+11 - Sistema confirma a compra ao cliente;
+
+12 - Sistema registra a venda do ingresso;
+
+13 - Cliente obtém o ingresso.
+
+**Fluxos Secundários**
+
+<ins>FS1 – Ingresso impresso</ins>
+
+      10.1 - Cliente seleciona a opção “Obter ingresso impresso”;
+
+<ins>FS2 – Ingresso gratuito (Programa Fidelidade)</ins>
+
+      8.1 - Sistema informa que o cliente tem direito a um ingresso gratuito por ser seu mês de aniversário;
+
+      8.2 - Sistema fornece a opção de aplicar o benefício;
+
+      8.3 - Cliente aplica o benefício;
+
+      8.4 - Sistema recalcula o valor da compra;
+
+<ins>FS3 – Assento Especial (Programa Fidelidade)</ins>
+
+       5.1 - Sistema informa que o cliente tem direito a escolher o(s) assento(s) especiais pela compra antecipada de 2 dias;
+
+       5.2 - Sistema desbloqueia disponibilidade dos assentos especiais;
+
+<ins>FS4 – Meia entrada (Estudante/Professor)</ins>
+
+      8.1 - Cliente seleciona a opção de meia-entrada;
+
+      8.2 - Sistema solicita identificação de registro na unidade educacional (RA);
+
+      8.3 - Cliente confirma os dados;
+
+<ins>FS5 – Meia entrada (Idoso)</ins>
+
+      8.1 – Sistema informa o cliente que ele tem direito a meia entrada por conta do benefício do Idoso;
+
+      8.2 - Cliente confirma o benefício;
