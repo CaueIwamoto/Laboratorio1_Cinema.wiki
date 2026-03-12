@@ -109,31 +109,29 @@
 
 **Fluxo Principal**
 
-1 - Cliente consulta catalogo de filmes;
+1 - Cliente consulta catálogo de filmes;
 
-2 - Cliente consulta catalogo de filmes;
+2 - Sistema informa lista de filmes em cartaz;
 
-3 - Sistema informa lista de filmes em cartaz;
+3 - Cliente escolhe filme;
 
-4 - Cliente escolhe filme;
+4 - Cliente escolhe o dia e horário da sessão;
 
-5 - Cliente escolhe o dia e horário da sessão;
+5 - Cliente escolhe o assento disponível;
 
-6 - Cliente escolhe o assento disponível;
+6 - Cliente confirma as informações;
 
-7 - Cliente confirma as informações;
+7 - Sistema informa o valor da compra;
 
-8 - Sistema informa o valor da compra;
+8 - Cliente realiza a compra;
 
-9 - Cliente realiza a compra;
+9 - Cliente seleciona opção de “Obter ingresso virtual”;
 
-10 - Cliente seleciona opção de “Obter ingresso virtual”;
+10 - Sistema confirma a compra ao cliente;
 
-11 - Sistema confirma a compra ao cliente;
+11 - Sistema registra a venda do ingresso;
 
-12 - Sistema registra a venda do ingresso;
-
-13 - Cliente obtém o ingresso.
+12 - Cliente obtém o ingresso.
 
 **Fluxos Secundários**
 
