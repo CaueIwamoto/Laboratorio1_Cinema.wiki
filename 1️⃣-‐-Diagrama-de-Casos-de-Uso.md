@@ -27,17 +27,17 @@
 
 **Fluxo Principal**
 
-1 - Cliente acessa a opção de cadastro;
+      1 - Cliente acessa a opção de cadastro;
 
-2 - Sistema solicita os dados do cliente;
+      2 - Sistema solicita os dados do cliente;
 
-3 - Cliente informa os dados solicitados;
+      3 - Cliente informa os dados solicitados;
 
-4 - Cliente confirma as informações;
+      4 - Cliente confirma as informações;
 
-5 - Sistema registra o cliente no banco de dados;
+      5 - Sistema registra o cliente no banco de dados;
 
-6 - Sistema confirma o cadastro.
+      6 - Sistema confirma o cadastro.
 
 **Fluxo Secundário**
 
@@ -71,15 +71,15 @@
 
 **Fluxo Principal**
 
-1 - Cliente acessa a opção de login;
+      1 - Cliente acessa a opção de login;
 
-2 - Sistema solicita credenciais;
+      2 - Sistema solicita credenciais;
 
-3 - Cliente informa e-mail e senha;
+      3 - Cliente informa e-mail e senha;
 
-4 - Sistema valida as credenciais;
+      4 - Sistema valida as credenciais;
 
-5 - Sistema autentica o cliente e libera acesso.
+      5 - Sistema autentica o cliente e libera acesso.
 
 **Fluxo Secundário**
 
@@ -109,29 +109,29 @@
 
 **Fluxo Principal**
 
-1 - Cliente consulta catálogo de filmes;
+       1 - Cliente consulta catálogo de filmes;
 
-2 - Sistema informa lista de filmes em cartaz;
+       2 - Sistema informa lista de filmes em cartaz;
 
-3 - Cliente escolhe filme;
+       3 - Cliente escolhe filme;
 
-4 - Cliente escolhe o dia e horário da sessão;
+       4 - Cliente escolhe o dia e horário da sessão;
 
-5 - Cliente escolhe o assento disponível;
+       5 - Cliente escolhe o assento disponível;
 
-6 - Cliente confirma as informações;
+       6 - Cliente confirma as informações;
+ 
+       7 - Sistema informa o valor da compra;
 
-7 - Sistema informa o valor da compra;
+       8 - Cliente realiza a compra;
 
-8 - Cliente realiza a compra;
+      9 - Cliente seleciona opção de “Obter ingresso virtual”;
 
-9 - Cliente seleciona opção de “Obter ingresso virtual”;
+      10 - Sistema confirma a compra ao cliente;
 
-10 - Sistema confirma a compra ao cliente;
-
-11 - Sistema registra a venda do ingresso;
-
-12 - Cliente obtém o ingresso.
+      11 - Sistema registra a venda do ingresso;
+ 
+      12 - Cliente obtém o ingresso.
 
 **Fluxos Secundários**
 
