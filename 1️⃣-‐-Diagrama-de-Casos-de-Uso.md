@@ -85,11 +85,11 @@
 
 <ins>FS1 - Credenciais inválidas</ins>
 
-      3.1 - Sistema identifica credenciais incorretas;
+      4.1 - Sistema identifica credenciais incorretas;
 
-      3.2 - Sistema informa o erro de autenticação;
+      4.2 - Sistema informa o erro de autenticação;
 
-      3.3 - Cliente pode tentar novamente.
+      4.3 - Cliente pode tentar novamente.
 
 <ins>FS2 - Redefinir Senha</ins>
 
@@ -137,17 +137,17 @@
 
 <ins>FS1 – Ingresso impresso</ins>
 
-      10.1 - Cliente seleciona a opção “Obter ingresso impresso”;
+      9.1 - Cliente seleciona a opção “Obter ingresso impresso”;
 
 <ins>FS2 – Ingresso gratuito (Programa Fidelidade)</ins>
 
-      8.1 - Sistema informa que o cliente tem direito a um ingresso gratuito por ser seu mês de aniversário;
+      7.1 - Sistema informa que o cliente tem direito a um ingresso gratuito por ser seu mês de aniversário;
 
-      8.2 - Sistema fornece a opção de aplicar o benefício;
+      7.2 - Sistema fornece a opção de aplicar o benefício;
 
-      8.3 - Cliente aplica o benefício;
+      7.3 - Cliente aplica o benefício;
 
-      8.4 - Sistema recalcula o valor da compra;
+      7.4 - Sistema recalcula o valor da compra;
 
 <ins>FS3 – Assento Especial (Programa Fidelidade)</ins>
 
@@ -157,14 +157,18 @@
 
 <ins>FS4 – Meia entrada (Estudante/Professor)</ins>
 
-      8.1 - Cliente seleciona a opção de meia-entrada;
+      7.1 - Cliente seleciona a opção de meia-entrada;
 
-      8.2 - Sistema solicita identificação de registro na unidade educacional (RA);
+      7.2 - Sistema solicita identificação de registro na unidade educacional (RA);
 
-      8.3 - Cliente confirma os dados;
+      7.3 - Cliente confirma os dados;
+
+      7.4 - Sistema recalcula o valor da compra;
 
 <ins>FS5 – Meia entrada (Idoso)</ins>
 
-      8.1 – Sistema informa o cliente que ele tem direito a meia entrada por conta do benefício do Idoso;
+      7.1 – Sistema informa o cliente que ele tem direito a meia entrada por conta do benefício do Idoso;
 
-      8.2 - Cliente confirma o benefício;
+      7.2 - Cliente confirma o benefício;
+
+      7.3 - Sistema recalcula o valor da compra;
