@@ -6,7 +6,8 @@
 
 **Imagem diagrama dos casos de uso:**
 
-<img width="789" height="683" alt="Caso_de_uso drawio" src="https://github.com/user-attachments/assets/5fbdc0f9-4cc4-4030-9c3c-c27bd242457e" />
+<img width="767" height="678" alt="Casos_De_Uso_ drawio" src="https://github.com/user-attachments/assets/cfc8ef60-1ea4-42e1-82b2-df2dd132a2fc" />
+
 
 ## Descrição dos Casos de Uso
 
