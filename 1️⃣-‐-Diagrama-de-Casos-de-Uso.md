@@ -27,7 +27,7 @@
 
 **Fluxo Principal**
 
-      1 - Cliente acessa a opção de cadastro;
+      1 - Cliente acessa a opção de cadastro cliente;
 
       2 - Sistema solicita os dados do cliente;
 
@@ -99,7 +99,10 @@
   
       3.3 - Cliente informa o código;
 
-      3.4 - Sistema permite a redefinição de senha.
+      3.4 - Sistema permite a redefinição de senha;
+    
+      3.5 - Cliente informa nova senha;
+
 
 **📌 UC_03 – Comprar ingresso**
 
@@ -216,7 +219,7 @@
 
 **Fluxo Principal**
 
-      1 - Administrador acessa a opção de cadastro;
+      1 - Administrador acessa a opção de cadastro de administrador;
 
       2 - Sistema solicita os dados do administrador;
 
@@ -280,7 +283,9 @@
 
       3.3 - Administrador informa o código;
 
-      3.4 - Sistema permite a redefinição de senha.
+      3.4 - Sistema permite a redefinição de senha;
+
+      3.5 - Cliente informa nova senha.
 
 **📌 UC_07 – Gerenciar Sessões**
 
