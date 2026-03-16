@@ -63,7 +63,7 @@
 
       1.4 - Cliente confirma o cadastro.
 
-**📌 UC_02 – Realizar login**
+**📌 UC_02 – Realizar login cliente**
 
 - **Atores:** Cliente
 
