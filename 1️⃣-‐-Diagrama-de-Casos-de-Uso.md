@@ -6,8 +6,7 @@
 
 **Imagem diagrama dos casos de uso:**
 
-<img width="836" height="736" alt="Diagrama_Casos_De_Uso_ATT_2 drawio" src="https://github.com/user-attachments/assets/479bf740-8715-47ee-8e70-992861d21b59" />
-
+<img width="789" height="683" alt="Caso_de_uso drawio" src="https://github.com/user-attachments/assets/5fbdc0f9-4cc4-4030-9c3c-c27bd242457e" />
 
 ## Descrição dos Casos de Uso
 
