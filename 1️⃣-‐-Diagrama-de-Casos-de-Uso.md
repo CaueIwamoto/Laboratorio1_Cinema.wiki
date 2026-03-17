@@ -121,60 +121,58 @@
        4 - Cliente escolhe o dia e horário da sessão;
 
        5 - Cliente escolhe o assento disponível;
-
-       6 - Cliente confirma as informações;
  
-       7 - Sistema informa o valor da compra;
+       6 - Sistema informa o valor da compra;
 
-       8 - Cliente realiza a compra;
+       7 - Cliente realiza a compra;
 
-      9 - Cliente seleciona opção de “Obter ingresso virtual”;
+      8 - Cliente seleciona opção de “Obter ingresso virtual”;
 
-      10 - Sistema confirma a compra ao cliente;
+      9 - Sistema confirma a compra ao cliente;
 
-      11 - Sistema registra a venda do ingresso;
+      10 - Sistema registra a venda do ingresso;
  
-      12 - Cliente obtém o ingresso.
+      11 - Cliente obtém o ingresso.
 
 **Fluxos Secundários**
 
 - <ins>FS1 – Ingresso impresso</ins>
 
-      9.1 - Cliente seleciona a opção “Obter ingresso impresso”;
+      8.1 - Cliente seleciona a opção “Obter ingresso impresso”;
 
 - <ins>FS2 – Ingresso gratuito (Programa Fidelidade)</ins>
 
-      7.1 - Sistema informa que o cliente tem direito a um ingresso gratuito por ser seu mês de aniversário;
+      6.1 - Sistema informa que o cliente tem direito a um ingresso gratuito por ser seu mês de aniversário;
 
-      7.2 - Sistema fornece a opção de aplicar o benefício;
+      6.2 - Sistema fornece a opção de aplicar o benefício;
 
-      7.3 - Cliente aplica o benefício;
+      6.3 - Cliente aplica o benefício;
 
       7.4 - Sistema recalcula o valor da compra.
 
 - <ins>FS3 – Assento Especial (Programa Fidelidade)</ins>
 
-       5.1 - Sistema informa que o cliente tem direito a escolher o(s) assento(s) especiais pela compra antecipada de 2 dias;
+       4.1 - Sistema informa que o cliente tem direito a escolher o(s) assento(s) especiais pela compra antecipada de 2 dias;
 
-       5.2 - Sistema desbloqueia disponibilidade dos assentos especiais.
+       4.2 - Sistema desbloqueia disponibilidade dos assentos especiais.
 
 - <ins>FS4 – Meia entrada (Estudante/Professor)</ins>
 
-      7.1 - Cliente seleciona a opção de meia-entrada;
+      6.1 - Cliente seleciona a opção de meia-entrada;
 
-      7.2 - Sistema solicita identificação de registro na unidade educacional (RA);
+      6.2 - Sistema solicita identificação de registro na unidade educacional (RA);
 
-      7.3 - Cliente confirma os dados;
+      6.3 - Cliente confirma os dados;
 
-      7.4 - Sistema recalcula o valor da compra.
+      6.4 - Sistema recalcula o valor da compra.
 
 - <ins>FS5 – Meia entrada (Idoso)</ins>
 
-      7.1 – Sistema informa o cliente que ele tem direito a meia entrada por conta do benefício do Idoso;
+      6.1 – Sistema informa o cliente que ele tem direito a meia entrada por conta do benefício do Idoso;
 
-      7.2 - Cliente confirma o benefício;
+      6.2 - Cliente confirma o benefício;
 
-      7.3 - Sistema recalcula o valor da compra.
+      6.3 - Sistema recalcula o valor da compra.
 
 
 **📌 UC_04 – Gerar Lista Oficial de Filmes**
