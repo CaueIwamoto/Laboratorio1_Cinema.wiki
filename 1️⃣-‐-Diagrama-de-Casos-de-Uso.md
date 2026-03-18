@@ -325,17 +325,9 @@
 
       3 - Administrador envia o relatório para a ANCINE.
 
-**Fluxo Secundário**
+**Fluxo Secundário*
 
-- <ins>FS1 - Falha na geração</ins>
-
-      1.1 - Relatório sofre erro na consolidação;
-
-      1.2 - Sistema informa a falha;
-
-      1.3 - Administrador tenta corrige o relatório.
-
-- <ins>FS2 - Falha no envio</ins>
+- <ins>FS1 - Falha no envio</ins>
 
       2.1 - Relatório sofre erro de processamento de envio;
 
