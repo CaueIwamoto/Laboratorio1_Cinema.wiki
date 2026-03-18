@@ -181,15 +181,7 @@
 
 **Fluxos Secundários**
 
-- <ins>FS1 – Erro na geração</ins>
-
-      2.1 - Documento sofre erro de processamento;
-
-      2.2 - ANCINE informa o Administrador que haverá atraso no envio;
-
-      2.3 – ANCINE regulariza o erro.
-
-- <ins>FS2 – Erro de validação</ins> 
+- <ins>FS1 – Erro de validação</ins> 
 
       3.1 - ANCINE encontra uma inconsistência de informação no documento;
 
