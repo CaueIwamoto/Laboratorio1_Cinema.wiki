@@ -259,19 +259,8 @@
 
       3.2 - Sistema informa o erro de autenticação;
 
-      3.3 - Administrador pode tentar novamente.
+      3.3 - Administrador pode tentar novamente ou redefinir dados.
 
-- <ins>FS2 - Redefinir Senha</ins>
-
-      3.1 - Administrador seleciona a opção “Esqueci minha senha”;
-
-      3.2 - Sistema faz envia um código para o e-mail cadastrado;
-
-      3.3 - Administrador informa o código;
-
-      3.4 - Sistema permite a redefinição de senha;
-
-      3.5 - Cliente informa nova senha.
 
 **📌 UC_07 – Gerenciar Sessões**
 
