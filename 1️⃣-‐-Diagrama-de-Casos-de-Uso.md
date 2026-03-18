@@ -89,19 +89,7 @@
 
       4.2 - Sistema informa o erro de autenticação;
 
-      4.3 - Cliente pode tentar novamente.
-
-- <ins>FS2 - Redefinir Senha</ins>
-
-      3.1 - Cliente seleciona a opção “Esqueci minha senha”;
-
-      3.2 - Sistema faz envia um código para o e-mail cadastrado;
-  
-      3.3 - Cliente informa o código;
-
-      3.4 - Sistema permite a redefinição de senha;
-    
-      3.5 - Cliente informa nova senha;
+      4.3 - Cliente pode tentar novamente ou redefinir dados.
 
 
 **📌 UC_03 – Comprar ingresso**
