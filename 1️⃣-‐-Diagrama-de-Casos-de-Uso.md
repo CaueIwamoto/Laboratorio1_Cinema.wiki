@@ -59,9 +59,7 @@
 
       1.2 - Sistema cadastra cliente como fiel;
 
-      1.3 - Sistema informa os benefícios que um fiel pode ter;
-
-      1.4 - Cliente confirma o cadastro.
+      1.3 - Cliente confirma o cadastro.
 
 **📌 UC_02 – Realizar login cliente**
 
