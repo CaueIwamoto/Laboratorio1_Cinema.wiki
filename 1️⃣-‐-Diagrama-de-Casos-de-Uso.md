@@ -93,7 +93,7 @@
 
       3.1 - Cliente seleciona a opção “Esqueci minha senha”;
 
-      3.2 - Sistema faz envia um código para o e-mail cadastrado;
+      3.2 - Sistema envia um código para o e-mail cadastrado;
   
       3.3 - Cliente informa o código;
 
