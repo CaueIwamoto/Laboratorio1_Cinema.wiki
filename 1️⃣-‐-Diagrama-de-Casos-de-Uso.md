@@ -182,19 +182,17 @@
 
       2 - ANCINE gera o documento;
 
-      3 - ANCINE valida o documento;
-
       4 - ANCINE envia a lista para o Administrador mensalmente.
 
 **Fluxos Secundários**
 
-- <ins>FS1 – Erro de validação</ins> 
+- <ins>FS1 - Falha no envio</ins>
 
-      3.1 - ANCINE encontra uma inconsistência de informação no documento;
+      4.1 - Relatório sofre erro de processamento de envio;
 
-      3.2 - ANCINE informa o Administrador que haverá atraso no envio;
+      4.2 - Sistema informa a falha;
 
-      3.3 - ANCINE regulariza o erro.
+      4.3 - Administrador reenvia o relatório.
 
 **📌 UC_05 – Cadastrar Administrador**
 
