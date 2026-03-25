@@ -273,11 +273,9 @@
 
       3 - Administrador cria, altera ou remove sessões;
 
-      4 - Administrador confirma nova sessão;
+      4 - Sistema valida as alterações;
 
-      5 - Sistema valida as alterações;
-
-      6 - Sistema registra as informações atualizadas.
+      5 - Sistema registra as informações atualizadas.
 
 **Fluxo Secundário**
 
