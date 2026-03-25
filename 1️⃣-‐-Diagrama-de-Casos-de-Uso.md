@@ -111,7 +111,7 @@
        
        2 - Cliente consulta catálogo de filmes;
 
-       3- Sistema informa lista de filmes em cartaz;
+       3 - Sistema informa lista de filmes em cartaz;
 
        4 - Cliente escolhe filme;
 
@@ -121,15 +121,13 @@
  
        7 - Sistema informa o valor da compra;
 
-       8 - Cliente realiza a compra;
+       8 - Cliente realiza o pagamento do ingresso;
 
        9 - Cliente seleciona opção de “Obter ingresso virtual”;
 
-       10 - Sistema confirma a compra ao cliente;
-
-       11 - Sistema registra a venda do ingresso;
+       10 - Sistema registra a venda do ingresso;
  
-       12 - Cliente obtém o ingresso.
+       11 - Cliente obtém o ingresso.
 
 **Fluxos Secundários**
 
@@ -149,9 +147,9 @@
 
 - <ins>FS3 – Assento Especial (Programa Fidelidade)</ins>
 
-       5.1 - Sistema informa que o cliente tem direito a escolher o(s) assento(s) especiais pela compra antecipada de 2 dias;
+       6.1 - Sistema informa que o cliente tem direito a escolher o(s) assento(s) especiais pela compra antecipada de 2 dias;
 
-       5.2 - Sistema desbloqueia disponibilidade dos assentos especiais.
+       6.2 - Sistema desbloqueia disponibilidade dos assentos especiais.
 
 - <ins>FS4 – Meia entrada (Estudante/Professor)</ins>
 
