@@ -279,29 +279,13 @@
 
 **Fluxo Secundário**
 
-- <ins>FS1 - Conflito de horário</ins>
+- <ins>FS1 - Conflito de sessões</ins>
 
       3.1 - Sistema identifica conflito entre sessões;
 
       3.2 - Sistema informa erro ao administrador;
 
-      3.3 - Administrador ajusta o horário.
-
-- <ins>FS2 - Conflito de filme</ins>
-
-      3.1 - Sistema identifica conflito entre filmes;
-
-      3.2 - Sistema informa erro ao administrador;
-
-      3.3 - Administrador ajusta o filme.
-
-- <ins>FS3 - Conflito de sala</ins>
-
-      3.1 - Sistema identifica conflito entre salas;
-
-      3.2 - Sistema informa erro ao administrador;
-
-      3.3 - Administrador ajusta a sala.
+      3.3 - Administrador realiza o ajuste.
 
 **📌 UC_08 – Gerar Relatório**
 
