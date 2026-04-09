@@ -320,7 +320,7 @@
 
       3 - Administrador envia o relatório para a ANCINE.
 
-**Fluxo Secundário*
+**Fluxo Secundário**
 
 - <ins>FS1 - Falha no envio</ins>
 
