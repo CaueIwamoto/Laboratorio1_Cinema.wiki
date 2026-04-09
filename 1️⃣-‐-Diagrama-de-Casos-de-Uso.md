@@ -271,7 +271,7 @@
 
       2 - Sistema exibe sessões existentes;
 
-      3 - Administrador cria, altera ou remove sessões;
+      3 - Administrador cria ou remove sessões;
 
       4 - Sistema valida as alterações;
 
